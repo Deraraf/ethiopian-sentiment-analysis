@@ -1,0 +1,9 @@
+negative,neutral,positive,method,cluster
+50,44,101,kmeans,0
+6,13,22,kmeans,1
+18,13,12,kmeans,2
+20,19,32,kmedoids,0
+26,13,49,kmedoids,1
+28,38,54,kmedoids,2
+16,31,59,hierarchical,0
+58,39,76,hierarchical,1
