@@ -5,7 +5,17 @@ An unsupervised sentiment-analysis project comparing K-Means, K-Medoids, and agg
 ## Run
 
 ```bash
-.venv/bin/python -m ethiopian_sentiment_analysis.pipeline
+uv sync
+```
+
+# Activate Python Enviroment
+```bash
+source .venv/bin/actibate
+```
+
+# Run the Python code
+```bash
+uv run python -m ethiopian_sentiment_analysis.pipeline
 ```
 
 The pipeline cleans the raw CSV, applies TF-IDF, runs all three clustering methods, generates PCA coordinates, and writes results to `data/processed/`.
