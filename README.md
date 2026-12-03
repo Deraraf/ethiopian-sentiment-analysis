@@ -13,7 +13,7 @@ uv sync
 source .venv/bin/actibate
 ```
 
-# To run the Python code
+# Run the Python code
 ```bash
 uv run python -m ethiopian_sentiment_analysis.pipeline
 ```
