@@ -337,15 +337,15 @@ def create_annotation_template(df, output_dir):
     )
 
     # Sample across sources where possible.
-    sample = df.groupby("source", group_keys=False).apply(
-        lambda group: group.sample(
+    sample = pd.concat(
+        group.sample(
             n=max(
                 1,
                 round(sample_size * len(group) / len(df)),
             ),
             random_state=RANDOM_STATE,
-        ),
-        include_groups=True,
+        )
+        for _, group in df.groupby("source", group_keys=False)
     )
 
     # Keep the requested number of rows.
